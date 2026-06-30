@@ -1,3 +1,49 @@
+# 🚗 Car Rental Management System
+
+## 📌 Project Description
+The Car Rental Management System is a web-based application that allows users to rent cars easily and efficiently.  
+It helps manage car listings, customer information, rentals, payments, and maintenance records.  
+
+The system is built using a full-stack approach with a backend server and a simple frontend interface.
+
+---
+
+## 👨‍👩‍👧‍👦 Group Members
+- Abdirahman Mohamed Warsame
+- Abshir Yusuf Nur
+- Abukar Mohamed Nur Mohamed
+- Amal Bashir Abdi Ahmed
+- Ayub Mohamed Adam Ahmed
+
+
+---
+
+## 🛠️ Technology Stack
+
+### Frontend:
+- HTML
+- CSS
+- JavaScript
+
+### Backend:
+- Node.js
+- Express.js
+
+### Database / Storage:
+- JSON file / oracle pl/sql
+
+### Tools:
+- Git & GitHub
+- Visual Studio Code
+
+---
+
+## 🚀 How to Run the Project
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/abdirahman205/CarRentalManagementSystem.git
+
 # Car Rental Management System
 
 A premium, modern client-side Single Page Application (SPA) translating an Oracle SQL database schema and PL/SQL business rules (triggers, packages, functions, cursors) into a dynamic web interface.
